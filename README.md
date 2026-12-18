@@ -1,3 +1,7 @@
+# RiGallery | Documentation fork
+
+I use this fork of [fast4x/RiGallery](https://github.com/fast4x/RiGallery) for [README edits](https://github.com/NEVARLeVrai/RiGallery-NEVAR/commits/main/README.md?author=NEVARLeVrai). My contributions here focus on project documentation. The Android app, screenshots and releases described below belong to the upstream project.
+
 <div align="center">
   <img src="/docs/assets/logo/rigallery_logo_transparent.webp" width="170" alt="RiGallery Logo" />
 
