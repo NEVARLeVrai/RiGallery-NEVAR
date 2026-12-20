@@ -30,15 +30,15 @@ I use this fork of [fast4x/RiGallery](https://github.com/fast4x/RiGallery) for [
 
 # ✨ Features
 
-- 🌍 **Multi-language** — Supports your system language or custom choice.
-- 📸 **Image & video support** — Many formats.
+- 🌍 **Multi-language** · Supports your system language or custom choice.
+- 📸 **Image & video support** · Many formats.
 - 🧩 **Grid & mosaic views**
 - 🎞️ **Slideshow**
 - 🖌️ **Edit & add effects**
-- 🔒 **Vault** — Private media.
+- 🔒 **Vault** · Private media.
 - ⭐ **Favorites**
 - 📂 **Smart categories & albums**
-- 🔍 **Advanced search** — Terms & multiple tags.
+- 🔍 **Advanced search** · Terms & multiple tags.
 - 🚫 **Ignore folders/media**
 - 🗑️ **Trash bin**
 - 📊 **Statistics**
@@ -152,10 +152,10 @@ If you enjoy RiGallery, you can support its development:
 
 # 🫂 Acknowledgments
 
-- [**Gallery**](https://github.com/IacobIonut01/Gallery) — Base inspiration
+- [**Gallery**](https://github.com/IacobIonut01/Gallery) · Base inspiration
 - [**Website by Rohith Pai**](https://github.com/chayotic)
 - [**Logo by dAtA-TRoN**](https://github.com/dAtA-TRoN)
-- [**FlatIcon.com**](https://www.flaticon.com) — Free icons & stickers for your projects.
+- [**FlatIcon.com**](https://www.flaticon.com) · Free icons & stickers for your projects.
 
 ---
 
